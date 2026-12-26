@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-dark.svg">
-    <img alt="enkando: exotic technology, made practical" src="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-light.svg" width="640">
+    <img alt="enkando: the technology after next" src="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-light.svg" width="640">
   </picture>
 </p>
 
