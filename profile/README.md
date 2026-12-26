@@ -40,8 +40,10 @@ Established libraries, compiled for every common system and tested on each of th
 They run on Linux (x86-64 and ARM64), Windows and macOS (Apple silicon and Intel), with Python 3.12 to 3.14. They were
 first made for ckksml and can be used in any project. They are not official packages of those libraries.
 
-These packages are built and tested, and not yet on PyPI. The current release of ckksml, 0.1.0rc1, uses OpenFHE on
-Linux x86-64; the next one runs on all three libraries and all of these systems.
+```bash
+pip install any-openfhe any-seal any-lattigo    # each one works on its own
+pip install "ckksml[all-backends]"              # ckksml with the three of them
+```
 
 ## Take part
 
