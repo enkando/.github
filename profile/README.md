@@ -1,14 +1,16 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-dark.svg">
-    <img alt="enkando: open-source tools for computing on encrypted data" src="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-light.svg" width="640">
+    <img alt="enkando: exotic technology, made practical" src="https://raw.githubusercontent.com/enkando/.github/main/profile/images/enkando-light.svg" width="640">
   </picture>
 </p>
 
-Homomorphic encryption lets a computer work on data it cannot read. enkando makes it usable from Python, on the
-computers people already have.
+Some technologies sound like science fiction long after the science is done. enkando takes them out of the research
+papers and turns them into tools that anyone can install, read and build on.
 
-## Projects
+We start with computers that work on data they cannot read.
+
+## Encrypted computing
 
 ### [ckksml](https://github.com/enkando/ckksml)
 
