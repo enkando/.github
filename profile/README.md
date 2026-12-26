@@ -1,0 +1,51 @@
+<p align="center">
+  <a href="https://ckksml.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/banner-dark.svg">
+      <img alt="ckksml" src="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/banner-light.svg" width="560">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ckksml.org"><b>ckksml.org</b></a> &nbsp;·&nbsp;
+  <a href="https://ckksml.org/install.html">Install</a> &nbsp;·&nbsp;
+  <a href="https://ckksml.org/guide.html">User guide</a> &nbsp;·&nbsp;
+  <a href="https://ckksml.org/models/index.html">Models</a> &nbsp;·&nbsp;
+  <a href="https://ckksml.org/demos.html">Live demos</a>
+</p>
+
+We build open-source tools for machine learning on encrypted data. With **ckksml**, a client encrypts its samples, a
+server computes the predictions without ever seeing the data, and only the client can decrypt the result.
+
+If you know scikit-learn, you already know most of it:
+
+```python
+from ckksml.sklearn import LogisticRegression    # instead of sklearn.linear_model
+
+model = LogisticRegression().fit(X_train, y_train)
+model.compile(X_train)                           # chooses the encryption parameters
+model.predict(X_test, fhe="execute")             # encrypts, computes on ciphertexts, decrypts
+```
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ckksml/ckksml/blob/main/examples/colab_quickstart.ipynb)
+&nbsp;A complete example in the browser, with nothing to install.
+
+## Projects
+
+| Repository | What it is |
+|---|---|
+| [ckksml](https://github.com/ckksml/ckksml) | The library: encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS scheme |
+| [ckksml-openfhe](https://github.com/ckksml/ckksml-openfhe) | The OpenFHE Python bindings as portable wheels for Linux, Windows and macOS |
+| [ckksml-seal](https://github.com/ckksml/ckksml-seal) | The Microsoft SEAL Python bindings as portable wheels for Linux, Windows and macOS |
+
+The two wheel packages do not depend on ckksml and can be used in any project. They are in preparation and not yet on
+PyPI.
+
+## Get involved
+
+Questions, bug reports and ideas are welcome in the [issues](https://github.com/ckksml/ckksml/issues). To contribute
+code, start with the [contributing guide](https://github.com/ckksml/ckksml/blob/main/CONTRIBUTING.md). If ckksml is
+useful to you, a star helps other people find it.
+
+<img src="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/flag-br.svg" alt="Flag of Brazil" width="20" height="14"> &nbsp;A Brazilian open-source initiative.
