@@ -26,6 +26,11 @@ model.predict(X_test, fhe="execute")             # encrypts, computes on ciphert
 [User guide](https://ckksml.org/guide.html) &nbsp;·&nbsp; [Models](https://ckksml.org/models/index.html) &nbsp;·&nbsp;
 [Try it in Colab](https://colab.research.google.com/github/enkando/ckksml/blob/main/examples/colab_quickstart.ipynb)
 
+### [ckksml-engine](https://github.com/enkando/ckksml-engine)
+
+Our own engine for the encrypted computations of ckksml, written in Rust and made only for machine learning models. It is
+experimental and has had no external review, so it should not protect real data yet.
+
 ### Encryption libraries for Python
 
 Established libraries, compiled for every common system and tested on each of them.
