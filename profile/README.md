@@ -1,42 +1,19 @@
-# Kano Kobo
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/kanokobo-dark.svg">
+    <img alt="Kano Kobo: open-source tools for computing on encrypted data" src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/kanokobo-light.svg" width="640">
+  </picture>
+</p>
 
-Open-source tools for computing on encrypted data. *Kōbō* (工房) is Japanese for workshop.
+Homomorphic encryption lets a computer work on data it cannot read. Kano Kobo makes it usable from Python, on the
+computers people already have. *Kōbō* (工房) is Japanese for workshop.
 
 ## Projects
 
-| Repository | What it is |
-|---|---|
-| [ckksml](https://github.com/kanokobo/ckksml) | Encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS scheme |
-| [any-openfhe](https://github.com/kanokobo/any-openfhe) | OpenFHE for Python on Linux, Windows and macOS |
-| [any-seal](https://github.com/kanokobo/any-seal) | Microsoft SEAL for Python on Linux, Windows and macOS |
-| [any-lattigo](https://github.com/kanokobo/any-lattigo) | Lattigo for Python on Linux, Windows and macOS |
+### [ckksml](https://github.com/kanokobo/ckksml)
 
-The three `any-` packages were first made for ckksml, but they do not depend on it and can be used in any project. They
-are not official packages of OpenFHE, Microsoft SEAL or Lattigo.
-
-## ckksml
-
-<p align="center">
-  <a href="https://ckksml.org">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/banner-dark.svg">
-      <img alt="ckksml" src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/banner-light.svg" width="560">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://ckksml.org"><b>ckksml.org</b></a> &nbsp;·&nbsp;
-  <a href="https://ckksml.org/install.html">Install</a> &nbsp;·&nbsp;
-  <a href="https://ckksml.org/guide.html">User guide</a> &nbsp;·&nbsp;
-  <a href="https://ckksml.org/models/index.html">Models</a> &nbsp;·&nbsp;
-  <a href="https://ckksml.org/demos.html">Live demos</a>
-</p>
-
-With **ckksml**, a client encrypts its samples, a server computes the predictions without ever seeing the data, and only
-the client can decrypt the result.
-
-If you know scikit-learn, you already know most of it:
+Machine learning on encrypted data, with the interface of scikit-learn. A client encrypts its samples, a server computes
+the predictions without seeing them, and only the client can decrypt the result.
 
 ```python
 from ckksml.sklearn import LogisticRegression    # instead of sklearn.linear_model
@@ -46,26 +23,30 @@ model.compile(X_train)                           # chooses the encryption parame
 model.predict(X_test, fhe="execute")             # encrypts, computes on ciphertexts, decrypts
 ```
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokobo/ckksml/blob/main/examples/colab_quickstart.ipynb)
-&nbsp;A complete example in the browser, with nothing to install.
+[Website](https://ckksml.org) &nbsp;·&nbsp; [Install](https://ckksml.org/install.html) &nbsp;·&nbsp;
+[User guide](https://ckksml.org/guide.html) &nbsp;·&nbsp; [Models](https://ckksml.org/models/index.html) &nbsp;·&nbsp;
+[Try it in Colab](https://colab.research.google.com/github/kanokobo/ckksml/blob/main/examples/colab_quickstart.ipynb)
 
-### Platforms
+### Encryption libraries for Python
 
-The next release of ckksml runs natively, without a compiler, on three encryption libraries:
+Established libraries, compiled for every common system and tested on each of them.
 
-| System | OpenFHE | Lattigo | Microsoft SEAL | Python |
-|---|:-:|:-:|:-:|---|
-| Linux x86-64 and ARM64 | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
-| Windows x86-64 | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
-| macOS, Apple silicon and Intel | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
+| Package | Library | Schemes |
+|---|---|---|
+| [any-openfhe](https://github.com/kanokobo/any-openfhe) | [OpenFHE](https://github.com/openfheorg/openfhe-development) | CKKS, BFV, BGV, encrypted logic gates |
+| [any-seal](https://github.com/kanokobo/any-seal) | [Microsoft SEAL](https://github.com/microsoft/SEAL) | CKKS, BFV, BGV |
+| [any-lattigo](https://github.com/kanokobo/any-lattigo) | [Lattigo](https://github.com/tuneinsight/lattigo) | CKKS, BFV, BGV, lookup tables, several parties |
 
-Its packages are built and tested, and not yet on PyPI. The current release, 0.1.0rc1, has OpenFHE on Linux x86-64;
-see [how to install it](https://ckksml.org/install.html) on each system.
+They run on Linux (x86-64 and ARM64), Windows and macOS (Apple silicon and Intel), with Python 3.12 to 3.14. They were
+first made for ckksml and can be used in any project. They are not official packages of those libraries.
 
-## Get involved
+These packages are built and tested, and not yet on PyPI. The current release of ckksml, 0.1.0rc1, uses OpenFHE on
+Linux x86-64; the next one runs on all three libraries and all of these systems.
 
-Questions, bug reports and ideas are welcome in the [issues](https://github.com/kanokobo/ckksml/issues). To contribute
-code, start with the [contributing guide](https://github.com/kanokobo/ckksml/blob/main/CONTRIBUTING.md). If ckksml is
-useful to you, a star helps other people find it.
+## Take part
 
-<img src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/flag-br.svg" alt="Flag of Brazil" width="20" height="14"> &nbsp;A Brazilian open-source initiative.
+Questions, bug reports and ideas are welcome in the issues of each repository. To contribute code to ckksml, start with
+its [contributing guide](https://github.com/kanokobo/ckksml/blob/main/CONTRIBUTING.md). If a project is useful to you, a
+star helps other people find it.
+
+Founded by Bryan Kano. <img src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/flag-br.svg" alt="Flag of Brazil" width="20" height="14"> A Brazilian open-source initiative.

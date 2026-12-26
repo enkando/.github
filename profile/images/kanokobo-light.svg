@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" width="800" height="150" role="img" aria-labelledby="t">
+<title id="t">Kano Kobo: open-source tools for computing on encrypted data</title>
+<style>
+.word { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-weight: 600; font-size: 72px; letter-spacing: -0.01em; fill: #222832; }
+.kanji { font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans JP", Meiryo, sans-serif; font-weight: 700; font-size: 58px; fill: #1f5d99; }
+.tag { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-size: 23px; fill: #5b6472; }
+</style>
+<text class="word" x="400" y="78" text-anchor="middle">Kano Kobo<tspan class="kanji" dx="24">工房</tspan></text>
+<text class="tag" x="400" y="124" text-anchor="middle">Open-source tools for computing on encrypted data</text>
+</svg>
