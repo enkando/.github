@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150" width="800" height="150" role="img" aria-labelledby="t">
 <title id="t">kanokobo: open-source tools for computing on encrypted data</title>
 <style>
-.word { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-weight: 600; font-size: 72px; letter-spacing: -0.01em; fill: #e8ebef; }
-.kanji { font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", "Noto Sans JP", Meiryo, sans-serif; font-weight: 700; font-size: 58px; fill: #7fb2e5; }
-.tag { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-size: 23px; fill: #a3acb8; }
+.word { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-weight: 600; font-size: 70px; letter-spacing: -0.01em; fill: #e8ebef; }
+.tag { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans", sans-serif; font-size: 22px; fill: #a3acb8; }
 </style>
-<text class="word" x="400" y="78" text-anchor="middle">kanokobo<tspan class="kanji" dx="24">工房</tspan></text>
-<text class="tag" x="400" y="124" text-anchor="middle">Open-source tools for computing on encrypted data</text>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M167.90 44.00L150.00 75.00M167.90 44.00L150.00 13.00M167.90 44.00L203.69 44.00M185.80 75.00L150.00 75.00M185.80 75.00L203.69 44.00M185.80 75.00L203.69 106.00M167.90 106.00L150.00 75.00M167.90 106.00L203.69 106.00M167.90 106.00L150.00 137.00M132.10 106.00L150.00 75.00M132.10 106.00L150.00 137.00M132.10 106.00L96.31 106.00M114.20 75.00L150.00 75.00M114.20 75.00L96.31 106.00M114.20 75.00L96.31 44.00M132.10 44.00L150.00 75.00M132.10 44.00L96.31 44.00M132.10 44.00L150.00 13.00" stroke="#41688f" stroke-width="4.5"/><path d="M150.00 13.00L150.00 137.00M203.69 44.00L96.31 106.00M203.69 106.00L96.31 44.00" stroke="#7fb2e5" stroke-width="6.5"/><path d="M150.00 13.00L203.69 44.00L203.69 106.00L150.00 137.00L96.31 106.00L96.31 44.00Z" stroke="#7fb2e5" stroke-width="8"/></g>
+<text class="word" x="232" y="82">kanokobo</text>
+<text class="tag" x="235" y="122">Open-source tools for computing on encrypted data</text>
 </svg>
