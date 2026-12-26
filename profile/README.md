@@ -39,8 +39,20 @@ model.predict(X_test, fhe="execute")             # encrypts, computes on ciphert
 | [ckksml-openfhe](https://github.com/ckksml/ckksml-openfhe) | The OpenFHE Python bindings as portable wheels for Linux, Windows and macOS |
 | [ckksml-seal](https://github.com/ckksml/ckksml-seal) | The Microsoft SEAL Python bindings as portable wheels for Linux, Windows and macOS |
 
-The two wheel packages do not depend on ckksml and can be used in any project. They are in preparation and not yet on
-PyPI.
+The two wheel packages do not depend on ckksml and can be used in any project.
+
+## Platforms
+
+The next release of ckksml runs natively, without a compiler, on three encryption libraries:
+
+| System | OpenFHE | Lattigo | Microsoft SEAL | Python |
+|---|:-:|:-:|:-:|---|
+| Linux x86-64 and ARM64 | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
+| Windows x86-64 | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
+| macOS, Apple silicon and Intel | ✓ | ✓ | ✓ | 3.12, 3.13, 3.14 |
+
+Its packages are built and tested, and not yet on PyPI. The current release, 0.1.0rc1, has OpenFHE on Linux x86-64;
+see [how to install it](https://ckksml.org/install.html) on each system.
 
 ## Get involved
 
