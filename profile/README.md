@@ -6,7 +6,7 @@
 </p>
 
 Homomorphic encryption lets a computer work on data it cannot read. kanokobo makes it usable from Python, on the
-computers people already have. The name comes from *kōbō* (工房), Japanese for workshop.
+computers people already have.
 
 ## Projects
 
