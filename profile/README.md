@@ -36,11 +36,12 @@ model.predict(X_test, fhe="execute")             # encrypts, computes on ciphert
 | Repository | What it is |
 |---|---|
 | [ckksml](https://github.com/ckksml/ckksml) | The library: encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS scheme |
-| [ckksml-openfhe](https://github.com/ckksml/ckksml-openfhe) | The OpenFHE Python bindings as portable wheels for Linux, Windows and macOS |
-| [ckksml-seal](https://github.com/ckksml/ckksml-seal) | The Microsoft SEAL Python bindings as portable wheels for Linux, Windows and macOS |
-| [ckksml-lattigo](https://github.com/ckksml/ckksml-lattigo) | Lattigo's CKKS scheme as a C library, in portable Python wheels for Linux, Windows and macOS |
+| [any-openfhe](https://github.com/ckksml/any-openfhe) | OpenFHE for Python on Linux, Windows and macOS |
+| [any-seal](https://github.com/ckksml/any-seal) | Microsoft SEAL for Python on Linux, Windows and macOS |
+| [any-lattigo](https://github.com/ckksml/any-lattigo) | Lattigo's CKKS scheme as a C library, on Linux, Windows and macOS |
 
-The three wheel packages do not depend on ckksml and can be used in any project.
+The three `any-` packages were first made for ckksml, but they do not depend on it and can be used in any project. They
+are not official packages of OpenFHE, Microsoft SEAL or Lattigo.
 
 ## Platforms
 
