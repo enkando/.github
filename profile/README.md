@@ -1,8 +1,26 @@
+# Kano Kobo
+
+Open-source tools for computing on encrypted data. *Kōbō* (工房) is Japanese for workshop.
+
+## Projects
+
+| Repository | What it is |
+|---|---|
+| [ckksml](https://github.com/kanokobo/ckksml) | Encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS scheme |
+| [any-openfhe](https://github.com/kanokobo/any-openfhe) | OpenFHE for Python on Linux, Windows and macOS |
+| [any-seal](https://github.com/kanokobo/any-seal) | Microsoft SEAL for Python on Linux, Windows and macOS |
+| [any-lattigo](https://github.com/kanokobo/any-lattigo) | Lattigo for Python on Linux, Windows and macOS |
+
+The three `any-` packages were first made for ckksml, but they do not depend on it and can be used in any project. They
+are not official packages of OpenFHE, Microsoft SEAL or Lattigo.
+
+## ckksml
+
 <p align="center">
   <a href="https://ckksml.org">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/banner-dark.svg">
-      <img alt="ckksml" src="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/banner-light.svg" width="560">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/banner-dark.svg">
+      <img alt="ckksml" src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/banner-light.svg" width="560">
     </picture>
   </a>
 </p>
@@ -15,8 +33,8 @@
   <a href="https://ckksml.org/demos.html">Live demos</a>
 </p>
 
-We build open-source tools for machine learning on encrypted data. With **ckksml**, a client encrypts its samples, a
-server computes the predictions without ever seeing the data, and only the client can decrypt the result.
+With **ckksml**, a client encrypts its samples, a server computes the predictions without ever seeing the data, and only
+the client can decrypt the result.
 
 If you know scikit-learn, you already know most of it:
 
@@ -28,22 +46,10 @@ model.compile(X_train)                           # chooses the encryption parame
 model.predict(X_test, fhe="execute")             # encrypts, computes on ciphertexts, decrypts
 ```
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ckksml/ckksml/blob/main/examples/colab_quickstart.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kanokobo/ckksml/blob/main/examples/colab_quickstart.ipynb)
 &nbsp;A complete example in the browser, with nothing to install.
 
-## Projects
-
-| Repository | What it is |
-|---|---|
-| [ckksml](https://github.com/ckksml/ckksml) | The library: encrypted inference for scikit-learn, XGBoost and PyTorch models with the CKKS scheme |
-| [any-openfhe](https://github.com/ckksml/any-openfhe) | OpenFHE for Python on Linux, Windows and macOS |
-| [any-seal](https://github.com/ckksml/any-seal) | Microsoft SEAL for Python on Linux, Windows and macOS |
-| [any-lattigo](https://github.com/ckksml/any-lattigo) | Lattigo's CKKS scheme as a C library, on Linux, Windows and macOS |
-
-The three `any-` packages were first made for ckksml, but they do not depend on it and can be used in any project. They
-are not official packages of OpenFHE, Microsoft SEAL or Lattigo.
-
-## Platforms
+### Platforms
 
 The next release of ckksml runs natively, without a compiler, on three encryption libraries:
 
@@ -58,8 +64,8 @@ see [how to install it](https://ckksml.org/install.html) on each system.
 
 ## Get involved
 
-Questions, bug reports and ideas are welcome in the [issues](https://github.com/ckksml/ckksml/issues). To contribute
-code, start with the [contributing guide](https://github.com/ckksml/ckksml/blob/main/CONTRIBUTING.md). If ckksml is
+Questions, bug reports and ideas are welcome in the [issues](https://github.com/kanokobo/ckksml/issues). To contribute
+code, start with the [contributing guide](https://github.com/kanokobo/ckksml/blob/main/CONTRIBUTING.md). If ckksml is
 useful to you, a star helps other people find it.
 
-<img src="https://raw.githubusercontent.com/ckksml/.github/main/profile/images/flag-br.svg" alt="Flag of Brazil" width="20" height="14"> &nbsp;A Brazilian open-source initiative.
+<img src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/flag-br.svg" alt="Flag of Brazil" width="20" height="14"> &nbsp;A Brazilian open-source initiative.
