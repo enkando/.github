@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/kanokobo-dark.svg">
-    <img alt="Kano Kobo: open-source tools for computing on encrypted data" src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/kanokobo-light.svg" width="640">
+    <img alt="kanokobo: open-source tools for computing on encrypted data" src="https://raw.githubusercontent.com/kanokobo/.github/main/profile/images/kanokobo-light.svg" width="640">
   </picture>
 </p>
 
-Homomorphic encryption lets a computer work on data it cannot read. Kano Kobo makes it usable from Python, on the
-computers people already have. *Kōbō* (工房) is Japanese for workshop.
+Homomorphic encryption lets a computer work on data it cannot read. kanokobo makes it usable from Python, on the
+computers people already have. The name comes from *kōbō* (工房), Japanese for workshop.
 
 ## Projects
 
