@@ -5,10 +5,7 @@
   </picture>
 </p>
 
-Some technologies sound like science fiction long after the science is done. enkando takes them out of the research
-papers and turns them into tools that anyone can install, read and build on.
-
-We start with computers that work on data they cannot read.
+We build open-source tools from new research, made to be easy to install and use.
 
 ## Encrypted computing
 
