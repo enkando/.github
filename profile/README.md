@@ -41,7 +41,7 @@ Established libraries, compiled for every common system and tested on each of th
 | [any-seal](https://github.com/enkando/any-seal) | [Microsoft SEAL](https://github.com/microsoft/SEAL) | CKKS, BFV, BGV |
 | [any-lattigo](https://github.com/enkando/any-lattigo) | [Lattigo](https://github.com/tuneinsight/lattigo) | CKKS, BFV, BGV, lookup tables, several parties |
 
-They run on Linux (x86-64 and ARM64), Windows and macOS (Apple silicon and Intel), with Python 3.12 to 3.14. They were
+They run on Linux (x86-64 and ARM64), Windows and macOS (Apple silicon and Intel), with Python 3.12 to 3.15. They were
 first made for ckksml and can be used in any project. They are not official packages of those libraries.
 
 ```bash
